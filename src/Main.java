@@ -44,7 +44,7 @@ public class Main {
         var fightersWeight = fighter1 + fighter2;
         System.out.println(fightersWeight);
         var fightersWeightRazn = fighter2 - fighter1;
-        System.out.println(fightersWeightRazn);
+        System.out.println("Разница веса борцов: " + fightersWeightRazn);
 
         var fightersWeightRazn1 = fighter2 - fighter1;
         System.out.println(fightersWeightRazn1);
